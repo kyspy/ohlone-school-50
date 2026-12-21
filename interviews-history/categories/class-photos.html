@@ -32,44 +32,20 @@
 <style id="ohlone-red-theme">
 .site-header-clean { background: #d32f2f !important; border-bottom-color: #b71c1c !important; }
 .site-header-clean a, .site-header-clean .site-brand div { color: #ffffff !important; }
-.site-header-clean a:hover { background: rgba(255,255,255,0.14) !important; color: #ffffff !important; }
+.site-header-clean .site-nav a:hover { background: rgba(255,255,255,0.14) !important; color: #ffffff !important; }
 .site-footer-clean { background: #d32f2f !important; border-top-color: #b71c1c !important; color: #ffffff !important; }
 .site-footer-clean a { color: #ffffff !important; }
 #SITE_FOOTER { background: #d32f2f !important; }
 #SITE_FOOTER, #SITE_FOOTER * { color: #ffffff !important; }
 </style>
-    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="../../styles.css?v=20261221">
 <link rel="stylesheet" href="../../site_fonts.css">
 </head>
 <body>
 
   <!-- Clean Sticky Site Header -->
-  <header class="site-header-clean">
-    <div class="header-container">
-      
-      <!-- Site Branding -->
-      <a href="../../index.html" class="site-brand">
-        <div>
-          <div class="site-brand-title">50 Years of Teaching Hearts and Minds</div>
-          <div class="site-brand-subtitle">Ohlone Elementary School, Palo Alto, CA</div>
-        </div>
-      </a>
-
-      <!-- Navigation Menu -->
-      <nav class="site-nav">
-        <a href="../../index.html">All Posts</a>
-        <a href="../../interviews-history/categories/ohlone-folks.html">People</a>
-        <a href="../../interviews-history/categories/ohlone-history.html">History</a>
-        <a href="../../interviews-history/categories/class-photos.html">Class Photos</a>
-        <a href="../../interviews-history/categories/projects.html">Projects</a>
-        <a href="../../post/ohlone-docushort-life-long-learners.html">Documentary</a>
-        <a href="../../timeline.html">Timeline</a>
-        
-        <a href="../../about.html">About</a>
-      </nav>
-
-    </div>
-  </header>
+  <header id="site-header" class="site-header-clean" data-base="../../"></header>
+  <script src="../../site_header.js"></script>
 
   <!-- Main Container -->
   <main class="site-main-container"><!-- Post Grid -->
@@ -357,7 +333,7 @@
 <a href="../../interviews-history/tags/1990s.html" class="tag-pill">1990s (24)</a>
 <a href="../../interviews-history/tags/2000s.html" class="tag-pill">2000s (17)</a>
 <a href="../../interviews-history/tags/2010s.html" class="tag-pill">2010s (13)</a>
-<a href="../../interviews-history/tags/2020s.html" class="tag-pill">2020s (8)</a>
+<a href="../../interviews-history/tags/2020s.html" class="tag-pill">2020s (9)</a>
 <a href="../../interviews-history/tags/alumni.html" class="tag-pill">Alumni (3)</a>
 <a href="../../interviews-history/tags/farm.html" class="tag-pill">Farm (9)</a>
 <a href="../../interviews-history/tags/mi.html" class="tag-pill">Mandarin Immersion (4)</a>
@@ -372,10 +348,8 @@
   </main>
 
   <!-- Clean Footer -->
-  <footer class="site-footer-clean">
-    
-    <p style="margin:0;">© 50 Years of Ohlone Elementary School • Palo Alto, CA</p>
-  </footer>
+  <footer id="site-footer" class="site-footer-clean" data-base="../../"></footer>
+  <script src="../../site_footer.js"></script>
 
   <script src="../../site_blog.js"></script>
 </body>

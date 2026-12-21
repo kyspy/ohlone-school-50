@@ -66,13 +66,53 @@ a {
 .post-article h3,
 .post-article h4 {
   color: var(--ohlone-text);
-  line-height: 1.2;
+  line-height: 1.25;
+}
+
+.post-article h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0 0 18px;
+}
+
+.post-article h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 28px 0 12px;
+}
+
+.post-article h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 22px 0 10px;
+}
+
+.post-article h4 {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 18px 0 8px;
 }
 
 .post-article p,
 .post-article li {
+  font-size: 16px;
   color: var(--ohlone-text);
   line-height: 1.7;
+}
+
+.post-article blockquote {
+  margin: 18px 0;
+  padding: 12px 18px;
+  border-left: 3px solid var(--ohlone-red);
+  background: var(--ohlone-bg);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ohlone-text);
+}
+
+.post-article a {
+  color: var(--ohlone-blue);
+  text-decoration: underline;
 }
 
 .post-article img {
@@ -315,7 +355,7 @@ iframe[src*="youtu.be"] {
 .header-container {
   max-width: 1240px;
   margin: 0 auto;
-  padding: 8px 20px;
+  padding: 14px 20px 10px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -332,6 +372,17 @@ iframe[src*="youtu.be"] {
 
 .site-brand > div {
   display: block;
+}
+
+.site-brand-logo {
+  width: 41px;
+  height: 41px;
+  border-radius: 50%;
+  background: #ffffff;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
 }
 
 .site-brand-title {
@@ -366,8 +417,7 @@ iframe[src*="youtu.be"] {
   text-decoration: none;
 }
 
-.site-nav a:hover,
-.site-header-clean a:hover {
+.site-nav a:hover {
   background: rgba(255, 255, 255, 0.14);
   color: var(--ohlone-header-text);
 }
@@ -382,20 +432,24 @@ iframe[src*="youtu.be"] {
   color: #ffffff !important;
 }
 
-.site-header-clean a:hover {
+.site-header-clean .site-nav a:hover {
   background: rgba(255, 255, 255, 0.14) !important;
   color: #ffffff !important;
+}
+
+.site-header-clean .site-brand:hover {
+  background: transparent !important;
 }
 
 .site-footer-clean {
   background: var(--ohlone-red) !important;
   border-top-color: var(--ohlone-red-dark) !important;
   color: #ffffff !important;
-  padding: 32px 20px;
+  padding: 24px 20px !important;
   text-align: center;
   border-top: 1px solid #1e293b;
   font-size: 14px;
-  margin-top: 48px;
+  margin-top: 0 !important;
 }
 
 .site-footer-clean a {
@@ -433,7 +487,8 @@ iframe[src*="youtu.be"] {
 .timeline-header p {
   margin: 0;
   color: var(--ohlone-muted);
-  font-size: 15px;
+  font-size: 16px;
+  line-height: 1.7;
 }
 
 .timeline-stack {
